@@ -26,6 +26,7 @@ import org.junit.Ignore;
  */
 public class CoordinateTransformTest extends BaseCoordinateTransformTest {
 
+    @Test
     public void testFirst() {
         checkTransformFromGeo("proj=lcc  datum=NAD83 lon_0=-100d30 lat_1=48d44 lat_2=47d26 lat_0=47 x_0=600000 y_0=0 units=us-ft", -98.76756444444445, 48.13707861111111, 2391470.474, 419526.909, 0.01);
         checkTransformAndInverse("+proj=stere +ellps=WGS84 +lon_0=21.00000000 +lat_0=52.00000000 +no_defs", 0, 0,
