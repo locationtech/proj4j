@@ -91,6 +91,13 @@ public class InverseProjectionTest {
     }
 
     @Test
+    public void testEquatorialStereographicEllipsoid() {
+        check(projection("+proj=stere +ellps=GRS80"), 2, 1, 222644.854550117, 110610.883474174);
+        check(projection("+proj=stere +ellps=GRS80 +lat_0=0"),
+                17.92700550052892, -8.807361889558114, 2000000, -1000000);
+    }
+
+    @Test
     public void testRoundTripGrid() {
         for (String params : new String[] {"+proj=aitoff +R=6371000", "+proj=wintri +R=6371000",
                 "+proj=hammer +R=6371000", "+proj=hammer +R=6371000 +W=0.25 +M=2"}) {
