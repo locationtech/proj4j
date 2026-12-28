@@ -91,6 +91,8 @@ public class StereographicAzimuthalProjection extends AzimuthalProjection {
 				break;
 			case EQUATOR:
 				akm1 = 2. * scaleFactor;
+				sinphi0 = 0.;
+				cosphi0 = 1.;
 				break;
 			case OBLIQUE:
 				t = Math.sin(projectionLatitude);
